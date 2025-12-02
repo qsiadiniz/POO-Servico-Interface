@@ -10,11 +10,11 @@ public class Main {
         // Lista de serviços
         List<Servico> servicos = Arrays.asList(servicoInstalacao, servicoManutencao);
 
-        // Processamento dos serviços
+      
         Processador processador = new Processador();
         processador.processar(servicos);
 
-        // Lista de serviços notificáveis
+    
         List<Notificavel> notificaveis = Arrays.asList(servicoInstalacao, servicoManutencao);
 
         // Processamento das notificações
