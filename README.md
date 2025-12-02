@@ -1,1 +1,2 @@
-# POO-Servico-Interface
+# POO-Serviço
+Projeto em Programação Orientada a Objetos
